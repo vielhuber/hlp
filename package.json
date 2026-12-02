@@ -1,6 +1,6 @@
 {
     "name": "hlp",
-    "version": "4.0.1",
+    "version": "4.0.2",
     "main": "_js/_build/script.js",
     "module": "hlp.esm.js",
     "exports": {
@@ -61,7 +61,7 @@
         "postcss-cli": "^12.0.0",
         "postcss-tailwind-data-attr": "^1.0.7",
         "prettier": "^3.10.1",
-        "puppeteer": "^25.17.0",
+        "puppeteer": "^26.0.0",
         "replace-in-file": "^9.0.0",
         "rimraf": "^6.1.4",
         "run-sequence": "^2.2.1",
