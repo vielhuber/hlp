@@ -1,6 +1,6 @@
 {
     "name": "hlp",
-    "version": "4.0.0",
+    "version": "4.0.1",
     "main": "_js/_build/script.js",
     "module": "hlp.esm.js",
     "exports": {
@@ -67,7 +67,7 @@
         "run-sequence": "^2.2.1",
         "sass": "^1.108.2",
         "tailwindcss": "^4.3.5",
-        "terser": "^5.51.2",
+        "terser": "^5.51.3",
         "typescript": "^7.0.2",
         "vinyl-buffer": "^1.0.1",
         "vinyl-source-stream": "^2.0.0",
